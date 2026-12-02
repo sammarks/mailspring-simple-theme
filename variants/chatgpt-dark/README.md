@@ -4,6 +4,10 @@ A calm, modern theme inspired by ChatGPT's web and desktop interface: neutral
 surfaces, a quiet sidebar, system typography, rounded controls, and blue accents.
 Includes separately installable **ChatGPT Light** and **ChatGPT Dark** themes.
 
+Version 1.5.1 fixes sender icon startup when installed in Mailspring.
+
+Version 1.5.0 adds sender website icons to the mail list.
+
 Version 1.4.8 removes the outer listbox focus outline that appears as a line
 below the emails after archiving. Active-row highlighting remains visible.
 
@@ -63,6 +67,11 @@ not automatically follow system appearance; select the variant you prefer.
 Open `preview/index.html` in a browser to compare the two appearances with the
 **View dark theme / View light theme** button. The search field filters the
 sample message list. Mail actions in this illustrative preview are decorative.
+
+Mail-list icons use the latest sender’s website favicon. The theme requests the
+domain from DuckDuckGo’s icon service, which receives the domain and your IP
+address. Initials appear for common personal mail providers or when an image
+fails to load. Website icons do not authenticate messages.
 
 ## Customize
 
