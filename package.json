@@ -2,7 +2,7 @@
   "name": "mailspring-chatgpt-light",
   "title": "ChatGPT Light",
   "displayName": "ChatGPT Light",
-  "version": "1.5.1",
+  "version": "1.6.1",
   "description": "A calm ChatGPT-inspired Mailspring theme with soft neutral surfaces, rounded controls, and blue accents.",
   "theme": "ui",
   "license": "MIT",

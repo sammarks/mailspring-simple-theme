@@ -34,19 +34,19 @@ body .mail-label {
   .x { background-color: @text-color-subtle !important; }
 }
 
-// AccountColorBar has no class; match its inline color only in participant UI.
-.thread-list .participants-wrapper > span[style*="border-left"],
-.thread-list .participants > span[style*="border-left"],
-.thread-list .list-column > span[style*="border-left"] {
+// Keep Mailspring's account color source in the DOM for the timestamp chip.
+.thread-list .participants > span[style*="border-left"] { display: none; }
+
+body .thread-list .list-item .timestamp[style*="--chatgpt-account"] {
   display: inline-block;
-  flex-shrink: 0;
-  box-sizing: border-box;
-  width: 7px;
-  height: 7px !important;
-  border-left-width: 7px !important;
-  border-radius: 50%;
-  padding-left: 0 !important;
-  margin-right: 8px;
+  min-width: 0;
+  padding: 1px 6px;
+  line-height: 16px;
+  border-radius: 4px;
+  white-space: nowrap;
+  opacity: 1;
+  background-color: color-mix(in srgb, var(--chatgpt-account) 18%, @list-bg);
+  color: color-mix(in srgb, var(--chatgpt-account) 22%, @text-color-heading);
 }
 .composer-participant-field.from-field {
   .from-single-name[style*="border-left"],

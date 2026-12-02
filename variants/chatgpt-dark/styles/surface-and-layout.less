@@ -21,12 +21,13 @@ body .thread-list {
     display: none !important;
     background-image: none !important;
   }
-  // A neutral pill occupies the unused icon gutter, away from account dots.
+  // Reserve the outer edge on every row so marking mail read never moves the logo.
   .list-item { position: relative; }
+  .list-item .list-column:first-child { padding-left: 15px; }
   .list-item.unread::before {
     content: '';
     position: absolute;
-    left: 12px;
+    left: 4px;
     top: 50%;
     transform: translateY(-50%);
     width: 3px;

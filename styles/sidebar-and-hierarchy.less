@@ -48,18 +48,52 @@ body .thread-list .list-item {
   .timestamp { font-size: 11px; font-weight: 400; }
 }
 
+// Keep the sender mark centered even when native status controls appear.
+body .thread-list-narrow .icons-column {
+  display: grid;
+  align-self: stretch;
+  grid-template-rows: minmax(0, 1fr) 28px minmax(0, 1fr);
+  justify-items: center;
+  width: 28px;
+  flex: 0 0 28px;
+  margin-inline-end: 11px;
+
+  .thread-icon { grid-row: 1; }
+  .thread-injected-icons { grid-row: 2; align-self: center; }
+  .mail-important-icon { grid-row: 3; }
+}
+
+body .thread-list .list-column:has(> .thread-injected-icons .chatgpt-sender-icon) {
+  display: flex;
+  align-items: center;
+}
+
+#message-list .message-header:has(.chatgpt-sender-icon) {
+  > .message-participants { margin-inline-start: 37px; }
+  > .message-participants:has(> .chatgpt-sender-icon) {
+    position: relative;
+    > .chatgpt-sender-icon {
+      position: absolute;
+      inset-inline-start: -37px;
+      top: 4px;
+    }
+  }
+  &.pending .chatgpt-sender-icon { visibility: hidden; }
+}
+
+#message-list .message-header .chatgpt-sender-icon,
 body .thread-list .chatgpt-sender-icon {
   display: inline-block;
   position: relative;
-  width: 20px;
-  height: 20px;
+  width: 28px;
+  height: 28px;
   overflow: hidden;
   vertical-align: middle;
   border-radius: 5px;
   background: mix(@text-color-heading, @list-bg, 12%);
   color: @text-color-heading;
   text-align: center;
-  font: 600 10px/20px system-ui, sans-serif;
+  font: 600 11px/28px system-ui, sans-serif;
   pointer-events: none;
 
   img {
