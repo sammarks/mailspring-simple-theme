@@ -4,6 +4,8 @@ A calm, modern theme inspired by ChatGPT's web and desktop interface: neutral
 surfaces, a quiet sidebar, system typography, rounded controls, and blue accents.
 Includes separately installable **ChatGPT Light** and **ChatGPT Dark** themes.
 
+Version 1.6.3 hides Apply Label and restores Mark as Spam in the toolbar.
+
 Version 1.6.1 moves the account color into a tinted timestamp chip.
 
 Version 1.6.0 shows a sender avatar beside the From and To details in open messages.

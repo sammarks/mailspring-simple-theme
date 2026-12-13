@@ -52,6 +52,11 @@ body.is-blurred .sheet-toolbar-container {
   }
   &.btn-danger { background: @btn-danger-bg-color; color: #ffffff; }
 }
+// Match by icon because Apply Label shares its class with Move.
+button.btn-toolbar:has(img[src*="/toolbar-tag"]) {
+  display: none !important;
+}
+
 .sheet-toolbar .btn-toolbar {
   border-radius: 8px;
   background: transparent;
